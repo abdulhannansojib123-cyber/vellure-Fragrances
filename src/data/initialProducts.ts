@@ -401,7 +401,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 135,
     "images": [
-      "/src/assets/images/product_vellure_shahi_oud.jpg"
+      "/src/assets/images/product_vellure_shahi_oud_1.jpg",
+      "/src/assets/images/product_vellure_shahi_oud_2.jpg",
+      "/src/assets/images/product_vellure_shahi_oud_3.jpg"
     ],
     "notes": {
       "top": [
