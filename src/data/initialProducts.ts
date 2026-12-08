@@ -773,7 +773,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 160,
     "images": [
-      "/src/assets/images/product_vellure_misk_al_safa.jpg"
+      "/src/assets/images/product_vellure_misk_al_safa_1.jpg",
+      "/src/assets/images/product_vellure_misk_al_safa_2.jpg",
+      "/src/assets/images/product_vellure_misk_al_safa_3.jpg"
     ],
     "notes": {
       "top": [
@@ -837,7 +839,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 124,
     "images": [
-      "/src/assets/images/product_vellure_noor_e_chandan.jpg"
+      "/src/assets/images/product_vellure_noor_e_chandan_1.jpg",
+      "/src/assets/images/product_vellure_noor_e_chandan_2.jpg",
+      "/src/assets/images/product_vellure_noor_e_chandan_3.jpg"
     ],
     "notes": {
       "top": [
@@ -902,7 +906,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 92,
     "images": [
-      "/src/assets/images/product_vellure_ward_al_malaki.jpg"
+      "/src/assets/images/product_vellure_ward_al_malaki_1.jpg",
+      "/src/assets/images/product_vellure_ward_al_malaki_2.jpg",
+      "/src/assets/images/product_vellure_ward_al_malaki_3.jpg"
     ],
     "notes": {
       "top": [
@@ -970,7 +976,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 82,
     "images": [
-      "/src/assets/images/product_vellure_sandal_sultan.jpg"
+      "/src/assets/images/product_vellure_sandal_sultan_1.jpg",
+      "/src/assets/images/product_vellure_sandal_sultan_2.jpg",
+      "/src/assets/images/product_vellure_sandal_sultan_3.jpg"
     ],
     "notes": {
       "top": [
