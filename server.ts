@@ -347,9 +347,9 @@ function readData(): StoreData {
 
   // One-time catalog replacement: persisted stores created before the new
   // 14-product catalog must not keep serving the previous product list.
-  if ((data as any).catalogVersion !== 'vellure-14-products-v1') {
+  if ((data as any).catalogVersion !== 'vellure-14-products-v2') {
     data.products = JSON.parse(JSON.stringify(INITIAL_PRODUCTS));
-    (data as any).catalogVersion = 'vellure-14-products-v1';
+    (data as any).catalogVersion = 'vellure-14-products-v2';
     writeData(data);
   }
 

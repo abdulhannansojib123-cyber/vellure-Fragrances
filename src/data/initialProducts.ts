@@ -28,7 +28,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 48,
     "images": [
-      "/src/assets/images/product_vellure_nasim.jpg"
+      "/src/assets/images/product_vellure_nasim_1.jpg",
+      "/src/assets/images/product_vellure_nasim_2.jpg",
+      "/src/assets/images/product_vellure_nasim_3.jpg"
     ],
     "notes": {
       "top": [
@@ -99,7 +101,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 103,
     "images": [
-      "/src/assets/images/product_vellure_aswad.jpg"
+      "/src/assets/images/product_vellure_aswad_1.jpg",
+      "/src/assets/images/product_vellure_aswad_2.jpg",
+      "/src/assets/images/product_vellure_aswad_3.jpg"
     ],
     "notes": {
       "top": [
@@ -170,7 +174,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 5,
     "reviewsCount": 96,
     "images": [
-      "/src/assets/images/product_vellure_anbar.jpg"
+      "/src/assets/images/product_vellure_anbar_1.jpg",
+      "/src/assets/images/product_vellure_anbar_2.jpg",
+      "/src/assets/images/product_vellure_anbar_3.jpg"
     ],
     "notes": {
       "top": [
@@ -240,7 +246,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 5,
     "reviewsCount": 54,
     "images": [
-      "/src/assets/images/product_vellure_fajar.jpg"
+      "/src/assets/images/product_vellure_fajar_1.jpg",
+      "/src/assets/images/product_vellure_fajar_2.jpg",
+      "/src/assets/images/product_vellure_fajar_3.jpg"
     ],
     "notes": {
       "top": [
@@ -321,7 +329,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 112,
     "images": [
-      "/src/assets/images/product_vellure_gul_e_zafran.jpg"
+      "/src/assets/images/product_vellure_gul_e_zafran_1.jpg",
+      "/src/assets/images/product_vellure_gul_e_zafran_2.jpg",
+      "/src/assets/images/product_vellure_gul_e_zafran_3.jpg"
     ],
     "notes": {
       "top": [
@@ -461,7 +471,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 78,
     "images": [
-      "/src/assets/images/product_vellure_golap_e_noor.jpg"
+      "/src/assets/images/product_vellure_golap_e_noor_1.jpg",
+      "/src/assets/images/product_vellure_golap_e_noor_2.jpg",
+      "/src/assets/images/product_vellure_golap_e_noor_3.jpg"
     ],
     "notes": {
       "top": [
