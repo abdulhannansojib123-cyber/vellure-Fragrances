@@ -17,9 +17,9 @@ export const FloatingWhatsApp: React.FC = () => {
       id: 'oud',
       icon: '👑',
       labelBn: 'রাজকীয় উড ও আম্বার ঘ্রাণ',
-      labelEn: 'Royal Oud & Amber',
+      labelEn: 'Shahi Oud & Amber',
       queryBn: 'আসসালামু আলাইকুম! আমি তীব্র ও রাজকীয় উড/আম্বার আতরের রেকমেন্ডেশন চাই। আপনাদের বেস্ট কালেকশন কোনটা?',
-      queryEn: 'Hello! I am looking for rich and royal Oud & Amber attars. What are your top recommendations?'
+      queryEn: 'Hello! I am looking for rich and Shahi Oud & Amber attars. What are your top recommendations?'
     },
     {
       id: 'floral',

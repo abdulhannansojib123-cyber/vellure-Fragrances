@@ -158,18 +158,18 @@ function getDefaultData(): StoreData {
         items: [
           {
             productId: 'prod-1',
-            name: 'Oud Al Khaleej',
-            nameBn: 'উদ আল খালিজ',
-            image: '/src/assets/images/product_vellure_royal_oud_1.jpg',
+            name: 'Vellure Shahi Oud',
+            nameBn: 'ভ্যালুর শাহী উদ',
+            image: '/src/assets/images/product_vellure_shahi_oud.jpg',
             size: '6ml',
             price: 1350,
             quantity: 1
           },
           {
             productId: 'prod-2',
-            name: 'Arabian Musk',
-            nameBn: 'অ্যারাবিয়ান মাস্ক',
-            image: '/src/assets/images/product_vellure_musk_safi_1.jpg',
+            name: 'Vellure Misk Al Safa',
+            nameBn: 'ভ্যালুর মিস্ক আল সাফা',
+            image: '/src/assets/images/product_vellure_misk_al_safa.jpg',
             size: '3ml',
             price: 580,
             quantity: 1
@@ -218,9 +218,9 @@ function getDefaultData(): StoreData {
         items: [
           {
             productId: 'prod-4',
-            name: 'Amber Oud',
-            nameBn: 'অ্যাম্বার উদ',
-            image: '/src/assets/images/product_vellure_royal_sandal_official.jpg',
+            name: 'Vellure Sandal Sultan',
+            nameBn: 'ভ্যালুর স্যান্ডাল সুলতান',
+            image: '/src/assets/images/product_vellure_sandal_sultan.jpg',
             size: '6ml',
             price: 1290,
             quantity: 1
@@ -342,6 +342,14 @@ function readData(): StoreData {
         descriptionBn: 'প্রিমিয়াম গিফট বক্স ও উপহার সেট'
       }
     ];
+    writeData(data);
+  }
+
+  // One-time catalog replacement: persisted stores created before the new
+  // 14-product catalog must not keep serving the previous product list.
+  if ((data as any).catalogVersion !== 'vellure-14-products-v1') {
+    data.products = JSON.parse(JSON.stringify(INITIAL_PRODUCTS));
+    (data as any).catalogVersion = 'vellure-14-products-v1';
     writeData(data);
   }
 
@@ -558,7 +566,7 @@ app.post('/api/products', requireAdminAuth, (req, res) => {
 
   const rawImages: string[] = Array.isArray(newProduct.images)
     ? newProduct.images
-    : (newProduct.images ? [newProduct.images] : ['/src/assets/images/product_vellure_royal_oud_1.jpg']);
+    : (newProduct.images ? [newProduct.images] : ['/src/assets/images/product_vellure_shahi_oud.jpg']);
 
   const processedImages = rawImages
     .filter(Boolean)
@@ -570,7 +578,7 @@ app.post('/api/products', requireAdminAuth, (req, res) => {
     slug: newProduct.slug || slug,
     rating: newProduct.rating || 5.0,
     reviewsCount: newProduct.reviewsCount || 0,
-    images: processedImages.length > 0 ? processedImages : ['/src/assets/images/product_vellure_royal_oud_1.jpg']
+    images: processedImages.length > 0 ? processedImages : ['/src/assets/images/product_vellure_shahi_oud.jpg']
   };
 
   data.products.unshift(product);
@@ -1156,22 +1164,7 @@ function parseAndApplySheetRows(rows: any[], data: StoreData): { updatedCount: n
       const sNorm = (p.sku || '').toLowerCase().replace(/[^a-z0-9]/g, '');
       const slugNorm = p.slug.toLowerCase().replace(/[^a-z0-9]/g, '');
       return pNorm === normKey || sNorm === normKey || slugNorm === normKey ||
-        (normKey.includes('royalsandal') && pNorm.includes('royalsandal')) ||
-        (normKey.includes('whitechandan') && pNorm.includes('whitechandan')) ||
-        (normKey.includes('coolwater') && pNorm.includes('coolwater')) ||
-        (normKey.includes('bluedechanel') && pNorm.includes('bluedechanel')) ||
-        (normKey.includes('armaniblue') && pNorm.includes('armaniblue')) ||
-        (normKey.includes('acquadigio') && pNorm.includes('acqua')) ||
-        (normKey.includes('crimson') && pNorm.includes('crismon')) ||
-        (normKey.includes('crismon') && pNorm.includes('crimson')) ||
-        (normKey.includes('bombshell') && pNorm.includes('bombshell')) ||
-        (normKey.includes('vampire') && pNorm.includes('vampire')) ||
-        (normKey.includes('desire') && pNorm.includes('desire')) ||
-        (normKey.includes('musksafi') && pNorm.includes('musksafi')) ||
-        (normKey.includes('rosegold') && pNorm.includes('rosegold')) ||
-        (normKey.includes('saffronrose') && pNorm.includes('saffronrose')) ||
-        (normKey.includes('royaloud') && pNorm.includes('royaloud')) ||
-        (normKey.includes('baccarat') && pNorm.includes('baccarat'));
+        ['nasim','aswad','anbar','fajar','gulezafran','shahioud','golapenoor','baghenoor','gulnaar','jannat','miskalsafa','noorechandan','gulesurkh','sandalsultan'].some(key => normKey.includes(key) && (pNorm.includes(key) || slugNorm.includes(key)));
     });
 
     if (prod) {

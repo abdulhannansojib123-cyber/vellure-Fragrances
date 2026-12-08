@@ -38,8 +38,8 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({ slug }) 
 
   const product = products.find((p) =>
     p.slug === slug ||
-    (slug.includes('royal-sandal') && p.slug.includes('royal-sandal')) ||
-    (slug.includes('white-chandan') && p.slug.includes('white-chandan'))
+    (slug.includes('sandal-sultan') && p.slug.includes('sandal-sultan')) ||
+    (slug.includes('noor-e-chandan') && p.slug.includes('noor-e-chandan'))
   ) || products[0];
   const [selectedImage, setSelectedImage] = useState<string>(product.images[0] || '');
   const [selectedSize, setSelectedSize] = useState<'3ml' | '6ml'>('3ml');

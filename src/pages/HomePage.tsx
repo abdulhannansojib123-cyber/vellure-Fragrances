@@ -49,7 +49,7 @@ export const HomePage: React.FC = () => {
       ].join(' ').toLowerCase();
 
       if (selectedFilter === 'oud') {
-        return type.includes('oud') || name.includes('oud') || notes.includes('oud') || p.category === 'royal-oud';
+        return type.includes('oud') || name.includes('oud') || notes.includes('oud') || p.slug === 'shahi-oud';
       }
       if (selectedFilter === 'fresh') {
         return (
@@ -193,9 +193,9 @@ export const HomePage: React.FC = () => {
       rating: 5,
       review:
         language === 'bn'
-          ? 'বাক্কারাত রুজ আতরের ঘ্রাণ সত্যিই অভূতপূর্ব। জামদানি ও পাঞ্জাবিতে দিলে দুই দিন পর্যন্ত স্নিগ্ধ রাজকীয় সুবাস পাওয়া যায়।'
-          : 'Baccarat Rouge is a masterpiece. The ethereal saffron and warm amber notes lingered on my panjabi for over 48 hours.',
-      product: 'Baccarat Rouge (6ml)'
+          ? 'আম্বার আতরের ঘ্রাণ সত্যিই অভূতপূর্ব। জামদানি ও পাঞ্জাবিতে দিলে দুই দিন পর্যন্ত স্নিগ্ধ রাজকীয় সুবাস পাওয়া যায়।'
+          : 'Anbar is a masterpiece. The ethereal saffron and warm amber notes lingered on my panjabi for over 48 hours.',
+      product: 'Anbar (6ml)'
     },
     {
       name: 'Farhana Chowdhury',
@@ -203,9 +203,9 @@ export const HomePage: React.FC = () => {
       rating: 5,
       review:
         language === 'bn'
-          ? 'মাস্ক সাফি ও কুল ওয়াটারের স্নিগ্ধতা মন ছুঁয়ে গেছে। কোনো উগ্রতা নেই, একদম ফ্রেশ ও আভিজাত্যপূর্ণ।'
-          : 'Musk safi and Cool Water have this sublime, uplifting freshness that calms the senses. Fast cash on delivery service in Chattogram.',
-      product: 'Musk safi (6ml)'
+          ? 'মিস্ক আল সাফা ও নাসিমের স্নিগ্ধতা মন ছুঁয়ে গেছে। কোনো উগ্রতা নেই, একদম ফ্রেশ ও আভিজাত্যপূর্ণ।'
+          : 'Misk Al Safa and Nasim have this sublime, uplifting freshness that calms the senses. Fast cash on delivery service in Chattogram.',
+      product: 'Misk Al Safa (6ml)'
     },
     {
       name: 'Syed Nahian Ahmed',
@@ -213,9 +213,9 @@ export const HomePage: React.FC = () => {
       rating: 5,
       review:
         language === 'bn'
-          ? 'ব্লু ডি শ্যানেল এবং রয়েল চন্দনের ব্লেন্ড একদম লাক্সারি পারফিউমের মতো। ঢাকা থেকে সিলেটে মাত্র দুই দিনে পার্সেল পেয়েছি।'
-          : 'Blue de Chanel rivals luxury niche perfumery costing ten times more. The fresh citrus and smoky cedarwood dry-down is unforgettable.',
-      product: 'Blue de Chanel (6ml)'
+          ? 'জান্নাত এবং স্যান্ডাল সুলতানের ব্লেন্ড একদম লাক্সারি পারফিউমের মতো। ঢাকা থেকে সিলেটে মাত্র দুই দিনে পার্সেল পেয়েছি।'
+          : 'Jannat rivals luxury niche perfumery costing ten times more. The fresh citrus and smoky cedarwood dry-down is unforgettable.',
+      product: 'Jannat (6ml)'
     }
   ];
 

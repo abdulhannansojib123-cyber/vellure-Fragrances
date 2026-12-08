@@ -74,8 +74,8 @@ export const StickyAddToCartBar: React.FC = () => {
         products.find((p) => p.slug === routeParams.slug) ||
         products.find(
           (p) =>
-            (routeParams.slug.includes('royal-sandal') && p.slug.includes('royal-sandal')) ||
-            (routeParams.slug.includes('white-chandan') && p.slug.includes('white-chandan'))
+            (routeParams.slug.includes('sandal-sultan') && p.slug.includes('sandal-sultan')) ||
+            (routeParams.slug.includes('noor-e-chandan') && p.slug.includes('noor-e-chandan'))
         ) ||
         products[0]
       );

@@ -91,23 +91,23 @@ export const FragranceQuizModal: React.FC = () => {
       if (answers.scentNote === 'fresh') {
         if (type.includes('fresh') || type.includes('aquatic')) score += 35;
         if (allNotes.includes('bergamot') || allNotes.includes('marine') || allNotes.includes('mint') || allNotes.includes('lemon') || allNotes.includes('grapefruit')) score += 20;
-        if (prodName.includes('cool water') || prodName.includes('blue de chanel') || prodName.includes('acqua')) score += 25;
+        if (prodName.includes('nasim') || prodName.includes('jannat') || prodName.includes('fajar')) score += 25;
       } else if (answers.scentNote === 'woody') {
         if (type.includes('woody') || type.includes('sandalwood')) score += 35;
         if (allNotes.includes('sandalwood') || allNotes.includes('cedar') || allNotes.includes('vetiver') || allNotes.includes('chandan')) score += 20;
-        if (prodName.includes('royal sandal') || prodName.includes('white chandan') || prodName.includes('dark knight')) score += 25;
+        if (prodName.includes('sandal sultan') || prodName.includes('noor e chandan') || prodName.includes('aswad')) score += 25;
       } else if (answers.scentNote === 'floral') {
         if (type.includes('floral')) score += 35;
         if (allNotes.includes('rose') || allNotes.includes('jasmine') || allNotes.includes('lily') || allNotes.includes('taif')) score += 20;
-        if (prodName.includes('rose oud') || prodName.includes('taif') || prodName.includes('bombshell')) score += 25;
+        if (prodName.includes('golap e noor') || prodName.includes('bagh-e-noor') || prodName.includes('gulnaar')) score += 25;
       } else if (answers.scentNote === 'oriental') {
         if (type.includes('oud') || type.includes('oriental') || type.includes('amber')) score += 35;
         if (allNotes.includes('agarwood') || allNotes.includes('oud') || allNotes.includes('saffron') || allNotes.includes('amber')) score += 20;
-        if (prodName.includes('oud al khaleej') || prodName.includes('royal oud') || prodName.includes('amber oud')) score += 25;
+        if (prodName.includes('shahi oud') || prodName.includes('anbar')) score += 25;
       } else if (answers.scentNote === 'gourmand') {
         if (type.includes('amber') || type.includes('oriental')) score += 30;
         if (allNotes.includes('vanilla') || allNotes.includes('honey') || allNotes.includes('praline') || allNotes.includes('cinnamon') || allNotes.includes('apple')) score += 25;
-        if (prodName.includes('desire red') || prodName.includes('vampire blood') || prodName.includes('baccarat')) score += 25;
+        if (prodName.includes('gulnaar') || prodName.includes('ward-al-malaki') || prodName.includes('anbar')) score += 25;
       }
 
       // Step 2: Occasion matching
@@ -116,13 +116,13 @@ export const FragranceQuizModal: React.FC = () => {
         if (type.includes('fresh') || type.includes('musk')) score += 15;
       } else if (answers.occasion === 'prayers') {
         if (bestForText.includes('jummah') || bestForText.includes('prayer') || bestForText.includes('religious') || desc.includes('জুমার')) score += 35;
-        if (prodName.includes('musk safi') || prodName.includes('white chandan') || prodName.includes('royal sandal') || prodName.includes('white musk')) score += 25;
+        if (prodName.includes('misk al safa') || prodName.includes('noor e chandan') || prodName.includes('sandal sultan')) score += 25;
       } else if (answers.occasion === 'romantic') {
         if (bestForText.includes('romantic') || bestForText.includes('evening') || bestForText.includes('party') || bestForText.includes('date')) score += 35;
-        if (prodName.includes('desire red') || prodName.includes('vampire blood') || prodName.includes('rose oud') || prodName.includes('amber oud') || prodName.includes('dark knight')) score += 25;
+        if (prodName.includes('gulnaar') || prodName.includes('ward-al-malaki') || prodName.includes('golap e noor') || prodName.includes('anbar')) score += 25;
       } else if (answers.occasion === 'office') {
         if (bestForText.includes('office') || bestForText.includes('formal') || bestForText.includes('meeting') || bestForText.includes('business')) score += 35;
-        if (prodName.includes('blue de chanel') || prodName.includes('gentleman') || prodName.includes('royal sandal') || prodName.includes('royal oud')) score += 25;
+        if (prodName.includes('jannat') || prodName.includes('gentleman') || prodName.includes('sandal sultan') || prodName.includes('shahi oud')) score += 25;
       }
 
       // Step 3: Intensity matching
@@ -136,7 +136,7 @@ export const FragranceQuizModal: React.FC = () => {
         if (sillage.includes('moderate') || sillage.includes('sophisticated') || sillage.includes('magnetic')) score += 20;
       } else if (answers.intensity === 'soft') {
         if (sillage.includes('soft') || sillage.includes('close') || sillage.includes('intimate') || sillage.includes('gentle') || sillage.includes('velvety')) score += 30;
-        if (type.includes('musk') || prodName.includes('white chandan') || prodName.includes('musk safi')) score += 20;
+        if (type.includes('musk') || prodName.includes('noor e chandan') || prodName.includes('misk al safa')) score += 20;
       }
 
       // Boost featured / bestsellers for superior initial trust
@@ -322,8 +322,8 @@ export const FragranceQuizModal: React.FC = () => {
                   {
                     id: 'oriental' as const,
                     icon: Crown,
-                    title: 'Oriental & Royal Oud',
-                    titleBn: 'প্রাচ্য ও রাজকীয় উদ (Oriental & Royal Oud)',
+                    title: 'Oriental & Shahi Oud',
+                    titleBn: 'প্রাচ্য ও রাজকীয় উদ (Oriental & Shahi Oud)',
                     desc: 'Rare Cambodian agarwood, Persian saffron threads & rich dark amber.',
                     descBn: 'ক্যাম্বোডিয়ান খাঁটি আগরউড, জাফরানের রাজকীয় সুবাস ও ধোঁয়াটে অ্যাম্বার।',
                     highlight: 'Cambodian Oud • Saffron • Black Amber'

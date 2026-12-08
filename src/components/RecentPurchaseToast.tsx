@@ -21,7 +21,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'তানভীর এইচ.',
     city: 'Uttara, Dhaka',
     cityBn: 'উত্তরা, ঢাকা',
-    productSlug: 'royal-oud',
+    productSlug: 'shahi-oud',
     size: '6ml',
     timeAgoEn: '2 mins ago',
     timeAgoBn: '২ মিনিট আগে'
@@ -31,7 +31,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'সাবরিনা আর.',
     city: 'Nasirabad, Chattogram',
     cityBn: 'নাসিরাবাদ, চট্টগ্রাম',
-    productSlug: 'blue-de-chanel',
+    productSlug: 'jannat',
     size: '6ml',
     timeAgoEn: '5 mins ago',
     timeAgoBn: '৫ মিনিট আগে'
@@ -41,7 +41,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'কাজী ফারহান',
     city: 'Gulshan 2, Dhaka',
     cityBn: 'গুলশান ২, ঢাকা',
-    productSlug: 'royal-sandal',
+    productSlug: 'sandal-sultan',
     size: '6ml',
     timeAgoEn: '7 mins ago',
     timeAgoBn: '৭ মিনিট আগে'
@@ -51,7 +51,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'জায়েদ আল-মামুন',
     city: 'Zindabazar, Sylhet',
     cityBn: 'জিন্দাবাজার, সিলেট',
-    productSlug: 'white-chandan',
+    productSlug: 'noor-e-chandan',
     size: '3ml',
     timeAgoEn: '11 mins ago',
     timeAgoBn: '১১ মিনিট আগে'
@@ -61,7 +61,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'নাফিসা কে.',
     city: 'Dhanmondi, Dhaka',
     cityBn: 'ধানমন্ডি, ঢাকা',
-    productSlug: 'musk-safi',
+    productSlug: 'misk-al-safa',
     size: '6ml',
     timeAgoEn: '14 mins ago',
     timeAgoBn: '১৪ মিনিট আগে'
@@ -71,7 +71,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'মাহমুদুল এইচ.',
     city: 'Shaheb Bazar, Rajshahi',
     cityBn: 'সাহেব বাজার, রাজশাহী',
-    productSlug: 'cool-water',
+    productSlug: 'nasim',
     size: '3ml',
     timeAgoEn: '18 mins ago',
     timeAgoBn: '১৮ মিনিট আগে'
@@ -81,7 +81,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'শাহরিয়ার এন.',
     city: 'Khulna Sadar',
     cityBn: 'খুলনা সদর',
-    productSlug: 'vampire-blood',
+    productSlug: 'ward-al-malaki',
     size: '6ml',
     timeAgoEn: '23 mins ago',
     timeAgoBn: '২৩ মিনিট আগে'
@@ -101,7 +101,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'ফারজানা আক্তার',
     city: 'Agrabad, Chattogram',
     cityBn: 'আগ্রাবাদ, চট্টগ্রাম',
-    productSlug: 'armani-blue',
+    productSlug: 'fajar',
     size: '6ml',
     timeAgoEn: '34 mins ago',
     timeAgoBn: '৩৪ মিনিট আগে'
@@ -111,7 +111,7 @@ const PURCHASE_PROFILES: PurchaseProfile[] = [
     customerNameBn: 'সিয়াম চৌধুরী',
     city: 'Mirpur DOHS, Dhaka',
     cityBn: 'মিরপুর ডিওএইচএস, ঢাকা',
-    productSlug: 'desire-red',
+    productSlug: 'gulnaar',
     size: '3ml',
     timeAgoEn: '41 mins ago',
     timeAgoBn: '৪১ মিনিট আগে'
@@ -188,7 +188,7 @@ export const RecentPurchaseToast: React.FC = () => {
   if (isDismissed) return null;
 
   // Resolve authentic product details
-  const realImage = matchedProduct?.images?.[0] || '/src/assets/images/product_vellure_royal_sandal_official.jpg';
+  const realImage = matchedProduct?.images?.[0] || '/src/assets/images/product_vellure_sandal_sultan.jpg';
   const realName = matchedProduct
     ? (language === 'bn' ? matchedProduct.nameBn : matchedProduct.name)
     : (language === 'bn' ? 'খাঁটি আতর' : 'Pure Attar');

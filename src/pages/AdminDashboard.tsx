@@ -47,51 +47,20 @@ import {
 import { resolveImage } from '../utils/resolveImage';
 
 const PRESET_GALLERY_IMAGES_RAW = [
-  { name: 'Royal Sandal 6ml Flacon', url: '/src/assets/images/product_vellure_royal_sandal_6ml_official.jpg' },
-  { name: 'VELLURE Royal Sandal 3ml', url: '/src/assets/images/product_vellure_royal_sandal_official.jpg' },
-  { name: 'Royal Sandal Portrait Reserve', url: '/src/assets/images/product_vellure_royal_sandal_portrait.jpg' },
-  { name: 'Vellure White Chandan 6ml', url: '/src/assets/images/product_vellure_white_chandan_6ml_official.jpg' },
-  { name: 'Vellure White Chandan 3ml', url: '/src/assets/images/product_vellure_white_chandan_official.jpg' },
-  { name: 'Vellure White Chandan Portrait', url: '/src/assets/images/product_vellure_white_chandan_portrait.jpg' },
-  { name: 'Vellure Blue De Chanel Flacon 1', url: '/src/assets/images/product_vellure_blue_de_chanel_1.jpg' },
-  { name: 'Vellure Blue De Chanel 6ml', url: '/src/assets/images/product_vellure_blue_de_chanel_6ml.jpg' },
-  { name: 'Vellure Blue De Chanel Flacon 3', url: '/src/assets/images/product_vellure_blue_de_chanel_3.jpg' },
-  { name: 'Vellure Armani Blue 3ml / Flacon 1', url: '/src/assets/images/product_vellure_armani_blue_1.jpg' },
-  { name: 'Vellure Armani Blue 6ml', url: '/src/assets/images/product_vellure_armani_blue_6ml.jpg' },
-  { name: 'Vellure Armani Blue Flacon 3', url: '/src/assets/images/product_vellure_armani_blue_3.jpg' },
-  { name: 'Vellure Cool Water 3ml / Flacon 1', url: '/src/assets/images/product_vellure_cool_water_1.jpg' },
-  { name: 'Vellure Cool Water 6ml', url: '/src/assets/images/product_vellure_cool_water_6ml.jpg' },
-  { name: 'Vellure Cool Water Flacon 3', url: '/src/assets/images/product_vellure_cool_water_3.jpg' },
-  { name: 'Vellure Acqua Digio 3ml / Flacon 1', url: '/src/assets/images/product_vellure_acqua_digio_1.jpg' },
-  { name: 'Vellure Acqua Digio 6ml', url: '/src/assets/images/product_vellure_acqua_digio_6ml.jpg' },
-  { name: 'Vellure Acqua Digio Flacon 3', url: '/src/assets/images/product_vellure_acqua_digio_3.jpg' },
-  { name: 'Vellure Bombshell 3ml / Flacon 1', url: '/src/assets/images/product_vellure_bombshell_1.jpg' },
-  { name: 'Vellure Bombshell 6ml', url: '/src/assets/images/product_vellure_bombshell_2.jpg' },
-  { name: 'Vellure Bombshell Flacon 3', url: '/src/assets/images/product_vellure_bombshell_3.jpg' },
-  { name: 'Vellure Vampire Blood 3ml / Flacon 1', url: '/src/assets/images/product_vellure_vampire_blood_1.jpg' },
-  { name: 'Vellure Vampire Blood 6ml', url: '/src/assets/images/product_vellure_vampire_blood_2.jpg' },
-  { name: 'Vellure Vampire Blood Flacon 3', url: '/src/assets/images/product_vellure_vampire_blood_3.jpg' },
-  { name: 'Vellure Crismon 3ml / Flacon 1', url: '/src/assets/images/product_vellure_crismon_1.jpg' },
-  { name: 'Vellure Crismon 6ml', url: '/src/assets/images/product_vellure_crismon_2.jpg' },
-  { name: 'Vellure Crismon Flacon 3', url: '/src/assets/images/product_vellure_crismon_3.jpg' },
-  { name: 'Vellure Desire Red 3ml / Flacon 1', url: '/src/assets/images/product_vellure_desire_red_1.jpg' },
-  { name: 'Vellure Desire Red 6ml', url: '/src/assets/images/product_vellure_desire_red_2.jpg' },
-  { name: 'Vellure Desire Red Flacon 3', url: '/src/assets/images/product_vellure_desire_red_3.jpg' },
-  { name: 'Vellure Musk Safi 3ml / Flacon 1', url: '/src/assets/images/product_vellure_musk_safi_1.jpg' },
-  { name: 'Vellure Musk Safi 6ml', url: '/src/assets/images/product_vellure_musk_safi_2.jpg' },
-  { name: 'Vellure Musk Safi Flacon 3', url: '/src/assets/images/product_vellure_musk_safi_3.jpg' },
-  { name: 'Vellure Rose Gold 3ml / Flacon 1', url: '/src/assets/images/product_vellure_rose_gold_1.jpg' },
-  { name: 'Vellure Rose Gold 6ml', url: '/src/assets/images/product_vellure_rose_gold_2.jpg' },
-  { name: 'Vellure Rose Gold Flacon 3', url: '/src/assets/images/product_vellure_rose_gold_3.jpg' },
-  { name: 'Vellure Saffron Rose 3ml / Flacon 1', url: '/src/assets/images/product_vellure_saffron_rose_1.jpg' },
-  { name: 'Vellure Saffron Rose 6ml', url: '/src/assets/images/product_vellure_saffron_rose_2.jpg' },
-  { name: 'Vellure Saffron Rose Flacon 3', url: '/src/assets/images/product_vellure_saffron_rose_3.jpg' },
-  { name: 'Vellure Royal Oud 3ml / Flacon 1', url: '/src/assets/images/product_vellure_royal_oud_1.jpg' },
-  { name: 'Vellure Royal Oud 6ml', url: '/src/assets/images/product_vellure_royal_oud_2.jpg' },
-  { name: 'Vellure Royal Oud Flacon 3', url: '/src/assets/images/product_vellure_royal_oud_3.jpg' },
-  { name: 'Vellure Baccarat Rouge 3ml / Flacon 1', url: '/src/assets/images/product_vellure_baccarat_rouge_1.jpg' },
-  { name: 'Vellure Baccarat Rouge 6ml', url: '/src/assets/images/product_vellure_baccarat_rouge_2.jpg' },
-  { name: 'Vellure Baccarat Rouge Flacon 3', url: '/src/assets/images/product_vellure_baccarat_rouge_3.jpg' }
+  { name: 'Vellure Nasim', url: '/src/assets/images/product_vellure_nasim.jpg' },
+  { name: 'Vellure Aswad', url: '/src/assets/images/product_vellure_aswad.jpg' },
+  { name: 'Vellure Anbar', url: '/src/assets/images/product_vellure_anbar.jpg' },
+  { name: 'Vellure Fajar', url: '/src/assets/images/product_vellure_fajar.jpg' },
+  { name: 'Vellure Gul e Zafran', url: '/src/assets/images/product_vellure_gul_e_zafran.jpg' },
+  { name: 'Vellure Shahi Oud', url: '/src/assets/images/product_vellure_shahi_oud.jpg' },
+  { name: 'Vellure Golap e Noor', url: '/src/assets/images/product_vellure_golap_e_noor.jpg' },
+  { name: 'Vellure Bagh-e-Noor', url: '/src/assets/images/product_vellure_bagh_e_noor.jpg' },
+  { name: 'Vellure Gulnaar', url: '/src/assets/images/product_vellure_gulnaar.jpg' },
+  { name: 'Vellure Jannat', url: '/src/assets/images/product_vellure_jannat.jpg' },
+  { name: 'Vellure Misk Al Safa', url: '/src/assets/images/product_vellure_misk_al_safa.jpg' },
+  { name: 'Vellure Noor e Chandan', url: '/src/assets/images/product_vellure_noor_e_chandan.jpg' },
+  { name: 'Vellure Ward Al-Malaki', url: '/src/assets/images/product_vellure_ward_al_malaki.jpg' },
+  { name: 'Vellure Sandal Sultan', url: '/src/assets/images/product_vellure_sandal_sultan.jpg' },
 ];
 
 const PRESET_GALLERY_IMAGES = PRESET_GALLERY_IMAGES_RAW.map(item => ({
@@ -182,7 +151,7 @@ export const AdminDashboard: React.FC = () => {
     topNotes: 'Persian Saffron, Bergamot',
     heartNotes: 'Agarwood, Damask Rose',
     baseNotes: 'Smoky Amber, Mysore Sandalwood',
-    images: '/src/assets/images/product_vellure_royal_oud_1.jpg',
+    images: '/src/assets/images/product_vellure_shahi_oud.jpg',
     galleryImages: [] as string[],
     seasons: ['All-Season'] as string[],
     bestWeather: '',
@@ -467,7 +436,7 @@ export const AdminDashboard: React.FC = () => {
       topNotes: 'Calabrian Bergamot, Marine Ozone',
       heartNotes: 'Rosemary, White Jasmine',
       baseNotes: 'Patchouli, Mineral Amber, Cedar',
-      images: '/src/assets/images/product_vellure_cool_water_1.jpg',
+      images: '/src/assets/images/product_vellure_nasim.jpg',
       galleryImages: [],
       seasons: ['Summer', 'Monsoon'],
       bestWeather: 'High Summer and Humid Weather',
@@ -768,7 +737,7 @@ export const AdminDashboard: React.FC = () => {
         base: productForm.baseNotes.split(',').map((s) => s.trim())
       },
       images: Array.from(new Set([
-        (productForm.images || '').trim() || '/src/assets/images/product_vellure_royal_oud_1.jpg',
+        (productForm.images || '').trim() || '/src/assets/images/product_vellure_shahi_oud.jpg',
         ...(productForm.galleryImages || []).map((img) => img.trim()).filter((img) => img.length > 0)
       ])),
       seasons: productForm.seasons && productForm.seasons.length > 0 ? productForm.seasons : ['All-Season'],
@@ -1788,7 +1757,7 @@ export const AdminDashboard: React.FC = () => {
                           <td className="py-3.5 px-4">
                             <div className="flex items-center gap-3">
                               <img
-                                src={prod.images[0] || '/src/assets/images/product_vellure_royal_oud_1.jpg'}
+                                src={prod.images[0] || '/src/assets/images/product_vellure_shahi_oud.jpg'}
                                 alt={prod.name}
                                 className="w-11 h-11 rounded-lg object-cover border border-[#2D2B35] shrink-0"
                               />
@@ -2568,7 +2537,7 @@ export const AdminDashboard: React.FC = () => {
                           alt="Product preview"
                           className="w-full h-full object-cover"
                           onError={(e) => {
-                            (e.target as HTMLImageElement).src = '/src/assets/images/product_vellure_royal_oud_1.jpg';
+                            (e.target as HTMLImageElement).src = '/src/assets/images/product_vellure_shahi_oud.jpg';
                           }}
                         />
                       ) : (
@@ -2685,7 +2654,7 @@ export const AdminDashboard: React.FC = () => {
                             alt={`Gallery ${gIdx + 1}`}
                             className="w-full h-full object-cover"
                             onError={(e) => {
-                              (e.target as HTMLImageElement).src = '/src/assets/images/product_vellure_royal_oud_1.jpg';
+                              (e.target as HTMLImageElement).src = '/src/assets/images/product_vellure_shahi_oud.jpg';
                             }}
                           />
                           <span className="absolute top-1.5 left-1.5 bg-black/80 text-[9px] font-mono text-[#D4AF37] px-1.5 py-0.5 rounded">
@@ -2811,7 +2780,7 @@ export const AdminDashboard: React.FC = () => {
                       required
                       value={productForm.name}
                       onChange={(e) => setProductForm({ ...productForm, name: e.target.value })}
-                      placeholder="e.g. Oud Al Khaleej"
+                      placeholder="e.g. Shahi Oud"
                       className="w-full bg-[#18171D] border border-[#2B2932] px-3 py-2 rounded-lg text-white focus:outline-none focus:border-[#D4AF37]"
                     />
                   </div>
