@@ -14,7 +14,6 @@ export const HomePage: React.FC = () => {
   const { products, language, t, navigateTo, openQuickOrder, openScentQuiz } = useApp();
 
   const [currentSlide, setCurrentSlide] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
 
   // All Products Slider ref and scroll state
   const allProductsSliderRef = useRef<HTMLDivElement>(null);
@@ -164,14 +163,13 @@ export const HomePage: React.FC = () => {
     }
   ];
 
-  // Auto-slide every 5 seconds (standard normal timing)
+  // Auto-slide every 3.5 seconds
   useEffect(() => {
-    if (isPaused) return;
     const interval = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
-    }, 5000);
+      setCurrentSlide((prev) => (prev + 1) % 3);
+    }, 3500);
     return () => clearInterval(interval);
-  }, [isPaused, heroSlides.length]);
+  }, []);
 
   const nextSlide = useCallback(() => {
     setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
@@ -223,10 +221,8 @@ export const HomePage: React.FC = () => {
     <div className="space-y-16 sm:space-y-24 md:space-y-32 w-full max-w-full overflow-x-hidden">
       {/* 1. Hero Section - Pure Crystal-Clear Auto-Rotating Showcase with Zoom-In (No Text Overlay) */}
       <section
-        className="relative w-full max-w-[1920px] mx-auto aspect-[16/9] overflow-hidden select-none bg-[#0C0A13] cursor-pointer group"
+        className="relative w-[calc(100%-1.5rem)] sm:w-[calc(100%-3rem)] max-w-[1180px] mx-auto aspect-[16/9] overflow-hidden rounded-[24px] sm:rounded-[32px] shadow-2xl select-none bg-[#0C0A13] cursor-pointer group"
         onClick={() => navigateTo('shop')}
-        onMouseEnter={() => setIsPaused(true)}
-        onMouseLeave={() => setIsPaused(false)}
       >
         {/* Background Images with Smooth 1s Cross-fade & Ken Burns Zoom-In */}
         <div className="absolute inset-0 z-0">
