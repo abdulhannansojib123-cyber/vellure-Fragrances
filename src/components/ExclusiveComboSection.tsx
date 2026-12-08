@@ -307,7 +307,7 @@ export const ExclusiveComboSection: React.FC<ExclusiveComboSectionProps> = ({ pr
                 </div>
 
                 {/* Image Showcase Frame with Shine Sweep */}
-                <div className="relative aspect-[4/3] sm:aspect-square bg-[#181426]/60 backdrop-blur-md overflow-hidden flex items-center justify-center flacon-shine-container">
+                <div className="relative aspect-square bg-[#181426]/60 backdrop-blur-md overflow-hidden flex items-center justify-center flacon-shine-container">
                   <img
                     src={currentImage}
                     alt={language === 'bn' ? (product.nameBn || product.name) : product.name}

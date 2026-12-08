@@ -61,7 +61,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
       className="group relative bg-[#141122]/75 backdrop-blur-xl border border-[#D4AF37]/30 hover:border-[#FFE072] rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_16px_35px_rgba(0,0,0,0.8),0_0_25px_rgba(255,224,114,0.3)] hover:bg-[#1C172E]/85 cursor-pointer ring-0 hover:ring-1 hover:ring-[#FFE072]/50"
     >
       {/* Product Image Frame (65-75% height proportion) with Smooth Zoom & Shine Sweep */}
-      <div className="relative aspect-[4/3] sm:aspect-square bg-[#181426]/60 backdrop-blur-md overflow-hidden flex items-center justify-center flacon-shine-container">
+      <div className="relative aspect-square bg-[#181426]/60 backdrop-blur-md overflow-hidden flex items-center justify-center flacon-shine-container">
         {/* Fallback container with domain SVG icon while loading */}
         {!imageLoaded && (
           <div className="absolute inset-0 bg-gradient-to-tr from-[#141317] to-[#1E1D22] flex items-center justify-center">

@@ -122,7 +122,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({ slug }) 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
         {/* Left: Sticky Image Gallery (col-span-7) */}
         <div className="lg:col-span-7 space-y-4">
-          <div className="relative aspect-[4/3] sm:aspect-square bg-[#151224]/80 backdrop-blur-xl rounded-3xl overflow-hidden border border-[#D4AF37]/35 hover:border-[#FFE072] flex items-center justify-center flacon-shine-container shadow-[0_16px_40px_rgba(0,0,0,0.7)] hover:shadow-[0_20px_50px_rgba(0,0,0,0.85),0_0_30px_rgba(255,224,114,0.35)] transition-all duration-400 group cursor-zoom-in">
+          <div className="relative aspect-square bg-[#151224]/80 backdrop-blur-xl rounded-3xl overflow-hidden border border-[#D4AF37]/35 hover:border-[#FFE072] flex items-center justify-center flacon-shine-container shadow-[0_16px_40px_rgba(0,0,0,0.7)] hover:shadow-[0_20px_50px_rgba(0,0,0,0.85),0_0_30px_rgba(255,224,114,0.35)] transition-all duration-400 group cursor-zoom-in">
             <img
               src={selectedImage || product.images[0]}
               alt={product.name}
