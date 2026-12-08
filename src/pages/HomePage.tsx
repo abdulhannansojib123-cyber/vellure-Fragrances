@@ -150,17 +150,17 @@ export const HomePage: React.FC = () => {
     {
       id: 1,
       image: ASSET_IMAGES.hero1,
-      alt: 'VELLURE Luxury Attar Cover 1'
+      alt: 'VELLURE Bright Garden Attar Cover'
     },
     {
       id: 2,
       image: ASSET_IMAGES.hero2,
-      alt: 'VELLURE Luxury Attar Cover 2'
+      alt: 'VELLURE Royal Rose Attar Cover'
     },
     {
       id: 3,
       image: ASSET_IMAGES.hero3,
-      alt: 'VELLURE Luxury Attar Cover 3'
+      alt: 'VELLURE Emerald Arch Attar Cover'
     }
   ];
 
@@ -223,7 +223,7 @@ export const HomePage: React.FC = () => {
     <div className="space-y-16 sm:space-y-24 md:space-y-32 w-full max-w-full overflow-x-hidden">
       {/* 1. Hero Section - Pure Crystal-Clear Auto-Rotating Showcase with Zoom-In (No Text Overlay) */}
       <section
-        className="relative w-full max-w-full h-[45vh] sm:h-[62vh] md:h-[72vh] lg:h-[80vh] min-h-[300px] max-h-[820px] overflow-hidden select-none bg-[#0C0A13] cursor-pointer group"
+        className="relative w-full max-w-[1920px] mx-auto aspect-[16/9] overflow-hidden select-none bg-[#0C0A13] cursor-pointer group"
         onClick={() => navigateTo('shop')}
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
@@ -242,7 +242,7 @@ export const HomePage: React.FC = () => {
                 alt={slide.alt}
                 referrerPolicy="no-referrer"
                 className={`w-full h-full object-cover object-center filter brightness-100 contrast-[1.02] ${
-                  idx === currentSlide ? 'animate-hero-zoom' : 'scale-100'
+                  'scale-100'
                 }`}
               />
             </div>
