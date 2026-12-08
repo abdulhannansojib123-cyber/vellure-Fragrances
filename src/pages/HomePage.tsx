@@ -221,7 +221,7 @@ export const HomePage: React.FC = () => {
     <div className="space-y-16 sm:space-y-24 md:space-y-32 w-full max-w-full overflow-x-hidden">
       {/* 1. Hero Section - Pure Crystal-Clear Auto-Rotating Showcase with Zoom-In (No Text Overlay) */}
       <section
-        className="relative w-[calc(100%-1.5rem)] sm:w-[calc(100%-3rem)] max-w-[1180px] mx-auto aspect-[16/9] overflow-hidden rounded-[24px] sm:rounded-[32px] shadow-2xl select-none bg-[#0C0A13] cursor-pointer group"
+        className="relative w-full h-[56.25vw] max-h-[664px] overflow-hidden select-none bg-[#0C0A13] cursor-pointer group"
         onClick={() => navigateTo('shop')}
       >
         {/* Background Images with Smooth 1s Cross-fade & Ken Burns Zoom-In */}
