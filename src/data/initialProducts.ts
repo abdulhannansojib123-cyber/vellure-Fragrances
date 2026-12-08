@@ -545,7 +545,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 74,
     "images": [
-      "/src/assets/images/product_vellure_bagh_e_noor.jpg"
+      "/src/assets/images/product_vellure_bagh_e_noor_1.jpg",
+      "/src/assets/images/product_vellure_bagh_e_noor_2.jpg",
+      "/src/assets/images/product_vellure_bagh_e_noor_3.jpg"
     ],
     "notes": {
       "top": [
@@ -616,7 +618,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 95,
     "images": [
-      "/src/assets/images/product_vellure_gulnaar.jpg"
+      "/src/assets/images/product_vellure_gulnaar_1.jpg",
+      "/src/assets/images/product_vellure_gulnaar_2.jpg",
+      "/src/assets/images/product_vellure_gulnaar_3.jpg"
     ],
     "notes": {
       "top": [
@@ -689,7 +693,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 68,
     "images": [
-      "/src/assets/images/product_vellure_jannat.jpg"
+      "/src/assets/images/product_vellure_jannat_1.jpg",
+      "/src/assets/images/product_vellure_jannat_2.jpg",
+      "/src/assets/images/product_vellure_jannat_3.jpg"
     ],
     "notes": {
       "top": [
