@@ -221,7 +221,7 @@ export const HomePage: React.FC = () => {
     <div className="space-y-16 sm:space-y-24 md:space-y-32 w-full max-w-full overflow-x-hidden">
       {/* 1. Hero Section - Pure Crystal-Clear Auto-Rotating Showcase with Zoom-In (No Text Overlay) */}
       <section
-        className="relative w-full h-[56.25vw] max-h-[664px] overflow-hidden select-none bg-[#0C0A13] cursor-pointer group"
+        className="relative w-full aspect-[12/5] overflow-hidden select-none bg-[#0C0A13] cursor-pointer group"
         onClick={() => navigateTo('shop')}
       >
         {/* Background Images with Smooth 1s Cross-fade & Ken Burns Zoom-In */}
@@ -271,51 +271,6 @@ export const HomePage: React.FC = () => {
         >
           <ChevronRight className="w-4 h-4 sm:w-6 sm:h-6 transition-transform group-hover/btn:translate-x-0.5" />
         </button>
-
-        {/* Prominent High-Contrast Pop-Out Hero CTA Buttons */}
-        <div className="absolute bottom-11 sm:bottom-14 md:bottom-16 inset-x-0 z-20 flex flex-wrap items-center justify-center gap-2.5 sm:gap-4 px-4 pointer-events-auto">
-          {/* Shop Now Primary CTA */}
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              navigateTo('shop');
-            }}
-            className="px-5 sm:px-8 py-2.5 sm:py-3.5 rounded-full bg-gradient-to-r from-[#FFE072] via-[#E8B931] to-[#D4A31C] text-black font-black text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2 shadow-[0_4px_25px_rgba(232,185,49,0.7)] hover:shadow-[0_6px_35px_rgba(255,224,114,0.9)] hover:scale-105 active:scale-95 transition-all ring-2 ring-[#FFF4B8]/80 cursor-pointer"
-          >
-            <ShoppingBag className="w-4 h-4 fill-black text-black" />
-            <span>{language === 'bn' ? 'Shop Now (অর্ডার করুন)' : 'Shop Now'}</span>
-          </button>
-
-          {/* Explore Collection Secondary CTA */}
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              navigateTo('shop');
-            }}
-            className="px-4 sm:px-7 py-2.5 sm:py-3.5 rounded-full bg-black/75 hover:bg-black/90 text-[#FFE072] hover:text-white border-2 border-[#FFE072]/80 hover:border-[#FFE072] font-black text-xs sm:text-sm uppercase tracking-wider flex items-center gap-2 backdrop-blur-md shadow-2xl hover:scale-105 active:scale-95 transition-all cursor-pointer"
-          >
-            <span>{language === 'bn' ? 'Explore Collection' : 'Explore Collection'}</span>
-            <ArrowRight className="w-4 h-4 text-[#FFE072]" />
-          </button>
-
-          {/* 1-Click Quick Order Trigger if any products */}
-          {products.length > 0 && (
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                const topSeller = products.find((p) => p.bestSeller) || products[0];
-                openQuickOrder(topSeller, '3ml', 1);
-              }}
-              className="hidden md:flex px-5 py-3 rounded-full bg-[#181724]/90 hover:bg-[#252335] text-white hover:text-[#FFE072] border border-[#3E3C50] hover:border-[#FFE072]/60 font-bold text-xs uppercase tracking-wider items-center gap-1.5 backdrop-blur-md transition-all cursor-pointer shadow-lg"
-            >
-              <Zap className="w-3.5 h-3.5 text-[#FFE072] fill-[#FFE072]" />
-              <span>{language === 'bn' ? '১-ক্লিকে দ্রুত অর্ডার' : '1-Click Quick Order'}</span>
-            </button>
-          )}
-        </div>
 
         {/* Slide Indicators / Thumb Dots at Bottom */}
         <div className="absolute bottom-2.5 sm:bottom-4 inset-x-0 z-20 flex justify-center pointer-events-none">
