@@ -257,6 +257,19 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({ slug }) 
             </div>
           </div>
 
+          {product.includedItems && product.includedItems.length > 0 && (
+            <div className="p-4 rounded-2xl bg-[#151224]/75 border border-[#D4AF37]/35">
+              <p className="text-xs uppercase tracking-wider text-[#C5A059] font-semibold mb-2">
+                {language === 'bn' ? 'এই প্যাকে যা যা আছে' : 'What is in this pack'}
+              </p>
+              <ul className="space-y-1">
+                {product.includedItems.map((item) => (
+                  <li key={item} className="text-sm text-[#F3EFEA]">• {item}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {/* Size Selector */}
           <div className="space-y-3">
             <label className="text-xs uppercase tracking-wider text-[#C5A059] font-medium block">
