@@ -347,9 +347,9 @@ function readData(): StoreData {
 
   // One-time catalog replacement: persisted stores created before the new
   // 14-product catalog must not keep serving the previous product list.
-  if ((data as any).catalogVersion !== 'vellure-14-products-v10') {
+  if ((data as any).catalogVersion !== 'vellure-14-products-v11') {
     data.products = JSON.parse(JSON.stringify(INITIAL_PRODUCTS));
-    (data as any).catalogVersion = 'vellure-14-products-v10';
+    (data as any).catalogVersion = 'vellure-14-products-v11';
     data.settings = { ...data.settings,
       whatsappNumber: '+8801820032330', phone: '+880 1820-032330',
       email: 'contact@vellurefragrances.com',
@@ -1184,8 +1184,8 @@ function parseAndApplySheetRows(rows: any[], data: StoreData): { updatedCount: n
         prod.stock = Math.max(0, item.totalStock);
       }
 
-      if (item.price3ml && item.price3ml > 0) prod.price3ml = item.price3ml;
-      if (item.price6ml && item.price6ml > 0) prod.price6ml = item.price6ml;
+      // Prices are managed on the website; sheet sync updates stock only,
+      // so stale sheet prices cannot overwrite corrected website rates.
 
       updatedCount++;
       updatedItems.push({
