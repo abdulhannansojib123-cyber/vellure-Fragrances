@@ -1021,8 +1021,8 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-signature-trio-pack",
     "slug": "signature-trio-pack",
-    "name": "Signature Trio Pack (Gift Set)",
-    "nameBn": "সিগনেচার ট্রায়ো প্যাক (গিফট সেট)",
+    "name": "Darbar-e-Shahi (Gift Set)",
+    "nameBn": "দরবার-এ-শাহী (গিফট সেট)",
     "category": "gift_set",
     "categoryBn": "গিফট সেট",
     "fragranceType": "Oriental",
@@ -1030,8 +1030,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: শাহী উদ, মিস্ক আল সাফা ও গুল-এ-জাফরান।",
     "description": "This Vellure combo brings together Shahi Oud, Misk Al Safa, and Gul e Zafran in one gift-ready set, so you can choose a scent for different moods and occasions. Each attar is alcohol-free and made for long-lasting wear.",
     "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে শাহী উদ, মিস্ক আল সাফা ও গুল-এ-জাফরান। ভিন্ন মেজাজ ও উপলক্ষের জন্য পছন্দের সুবাস বেছে নিতে এটি উপহারের জন্য উপযোগী একটি সেট। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
-    "price3ml": 850,
-    "price6ml": 1550,
+    "price3ml": 910,
+    "price6ml": 1650,
     "originalPrice3ml": 1105,
     "originalPrice6ml": 1105,
     "discount": 23,
@@ -1093,8 +1093,8 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-gentleman-s-edit-pack",
     "slug": "gentleman-s-edit-pack",
-    "name": "Gentleman's Edit Pack (Gift Set)",
-    "nameBn": "জেন্টলম্যানস এডিট প্যাক (গিফট সেট)",
+    "name": "Mehfil-e-Shan (Gift Set)",
+    "nameBn": "মেহফিল-এ-শান (গিফট সেট)",
     "category": "gift_set",
     "categoryBn": "গিফট সেট",
     "fragranceType": "Woody",
@@ -1102,8 +1102,8 @@ export const INITIAL_PRODUCTS: Product[] = [
     "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: দিনের সতেজতার জন্য নাসিম, সন্ধ্যার আকর্ষণের জন্য আসওয়াদ ও শান্ত আভিজাত্যের জন্য স্যান্ডাল সুলতান।",
     "description": "This Vellure combo brings together Nasim for daytime freshness, Aswad for magnetic evenings, and Sandal Sultan for calm authority in one gift-ready set, so you can choose a scent for different moods and occasions. Each attar is alcohol-free and made for long-lasting wear.",
     "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে দিনের সতেজতার জন্য নাসিম, সন্ধ্যার আকর্ষণের জন্য আসওয়াদ ও শান্ত আভিজাত্যের জন্য স্যান্ডাল সুলতান। ভিন্ন মেজাজ ও উপলক্ষের জন্য পছন্দের সুবাস বেছে নিতে এটি উপহারের জন্য উপযোগী একটি সেট। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
-    "price3ml": 750,
-    "price6ml": 1350,
+    "price3ml": 660,
+    "price6ml": 1200,
     "originalPrice3ml": 975,
     "originalPrice6ml": 975,
     "discount": 23,
@@ -1165,17 +1165,17 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "id": "prod-elegant-aura-pack",
     "slug": "elegant-aura-pack",
-    "name": "Elegant Aura Pack (Gift Set)",
-    "nameBn": "এলিগ্যান্ট অরা প্যাক (গিফট সেট)",
+    "name": "Subh-e-Noor (Gift Set)",
+    "nameBn": "সুবহ-এ-নূর (গিফট সেট)",
     "category": "gift_set",
     "categoryBn": "গিফট সেট",
     "fragranceType": "Floral",
-    "shortDescription": "A curated Vellure gift set featuring Bagh-e-Noor, Noor e Chandan, and Fajar.",
-    "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: বাগ-এ-নূর, নূর-এ-চন্দন ও ফজর।",
-    "description": "This Vellure combo brings together Bagh-e-Noor, Noor e Chandan, and Fajar in one gift-ready set, so you can choose a scent for different moods and occasions. Each attar is alcohol-free and made for long-lasting wear.",
-    "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে বাগ-এ-নূর, নূর-এ-চন্দন ও ফজর। ভিন্ন মেজাজ ও উপলক্ষের জন্য পছন্দের সুবাস বেছে নিতে এটি উপহারের জন্য উপযোগী একটি সেট। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
-    "price3ml": 780,
-    "price6ml": 1400,
+    "shortDescription": "A curated Vellure gift set featuring Fajar, Jannat, and Noor e Chandan.",
+    "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: ফজর, জান্নাত ও নূর-এ-চন্দন।",
+    "description": "This Vellure combo brings together Fajar, Jannat, and Noor e Chandan in one gift-ready set, so you can choose a scent for different moods and occasions. Each attar is alcohol-free and made for long-lasting wear.",
+    "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে ফজর, জান্নাত ও নূর-এ-চন্দন। ভিন্ন মেজাজ ও উপলক্ষের জন্য পছন্দের সুবাস বেছে নিতে এটি উপহারের জন্য উপযোগী একটি সেট। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
+    "price3ml": 620,
+    "price6ml": 1160,
     "originalPrice3ml": 1014,
     "originalPrice6ml": 1014,
     "discount": 23,
@@ -1189,9 +1189,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 131,
     "images": [
-      "/src/assets/images/product_vellure_bagh_e_noor.jpg",
-      "/src/assets/images/product_vellure_noor_e_chandan.jpg",
-      "/src/assets/images/product_vellure_fajar.jpg"
+      "/src/assets/images/product_vellure_fajar.jpg",
+      "/src/assets/images/product_vellure_jannat.jpg",
+      "/src/assets/images/product_vellure_noor_e_chandan.jpg"
     ],
     "notes": {
       "top": [
@@ -1229,25 +1229,25 @@ export const INITIAL_PRODUCTS: Product[] = [
     "packaging": "Velvet cased soft collection",
     "packagingBn": "ভেলভেট কেসড সফট কালেকশন",
     "includedItems": [
-      "Golap e Noor",
-      "Noor e Chandan",
-      "Fajar"
+      "Fajar",
+      "Jannat",
+      "Noor e Chandan"
     ]
   },
   {
     "id": "prod-discovery-box",
     "slug": "discovery-box",
-    "name": "Discovery Box (Custom 6-Piece Master Coffret)",
-    "nameBn": "ডিসকভারি বক্স (কাস্টম ৬-পিস মাস্টার কফ্রেট)",
+    "name": "Khazana-e-Vellure (6-Piece Gift Set)",
+    "nameBn": "খাজানা-এ-ভেলুর (৬-পিস গিফট সেট)",
     "category": "gift_set",
     "categoryBn": "গিফট সেট",
     "fragranceType": "Oriental",
-    "shortDescription": "A curated Vellure gift set featuring Shahi Oud, Misk Al Safa, Gul e Zafran, Sandal Sultan, Nasim, and Ward Al-Malaki.",
-    "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: শাহী উদ, মিস্ক আল সাফা, গুল-এ-জাফরান, স্যান্ডাল সুলতান, নাসিম ও ওয়ার্ড আল-মালাকি।",
-    "description": "This Vellure combo brings together Shahi Oud, Misk Al Safa, Gul e Zafran, Sandal Sultan, Nasim, and Ward Al-Malaki in one gift-ready set, so you can choose a scent for different moods and occasions. Each attar is alcohol-free and made for long-lasting wear.",
-    "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে শাহী উদ, মিস্ক আল সাফা, গুল-এ-জাফরান, স্যান্ডাল সুলতান, নাসিম ও ওয়ার্ড আল-মালাকি। ভিন্ন মেজাজ ও উপলক্ষের জন্য পছন্দের সুবাস বেছে নিতে এটি উপহারের জন্য উপযোগী একটি সেট। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
-    "price3ml": 1250,
-    "price6ml": 2200,
+    "shortDescription": "A curated Vellure gift set featuring Shahi Oud, Misk Al Safa, Gul e Zafran, Sandal Sultan, Nasim, and Anbar.",
+    "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: শাহী উদ, মিস্ক আল সাফা, গুল-এ-জাফরান, স্যান্ডাল সুলতান, নাসিম ও আনবার।",
+    "description": "This Vellure combo brings together Shahi Oud, Misk Al Safa, Gul e Zafran, Sandal Sultan, Nasim, and Anbar in one gift-ready set, so you can choose a scent for different moods and occasions. Each attar is alcohol-free and made for long-lasting wear.",
+    "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে শাহী উদ, মিস্ক আল সাফা, গুল-এ-জাফরান, স্যান্ডাল সুলতান, নাসিম ও আনবার। ভিন্ন মেজাজ ও উপলক্ষের জন্য পছন্দের সুবাস বেছে নিতে এটি উপহারের জন্য উপযোগী একটি সেট। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
+    "price3ml": 1550,
+    "price6ml": 2850,
     "originalPrice3ml": 1625,
     "originalPrice6ml": 1625,
     "discount": 23,
@@ -1266,7 +1266,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       "/src/assets/images/product_vellure_gul_e_zafran.jpg",
       "/src/assets/images/product_vellure_sandal_sultan.jpg",
       "/src/assets/images/product_vellure_nasim.jpg",
-      "/src/assets/images/product_vellure_ward_al_malaki.jpg"
+      "/src/assets/images/product_vellure_anbar.jpg"
     ],
     "notes": {
       "top": [
@@ -1304,15 +1304,66 @@ export const INITIAL_PRODUCTS: Product[] = [
     "packaging": "Premium velvet presentation case",
     "packagingBn": "লাক্সারি ভেলভেট প্রেজেন্টেশন কেস",
     "includedItems": [
-      "Vellure Ward Al-Malaki",
-      "Vellure Bagh-e-Noor",
-      "Vellure Nasim",
-      "Vellure Jannat",
-      "Vellure Misk Al Safa",
-      "Vellure Anbar"
+      "Shahi Oud",
+      "Misk Al Safa",
+      "Gul e Zafran",
+      "Sandal Sultan",
+      "Nasim",
+      "Anbar"
     ]
+  },
+  {
+    "id": "prod-gulbahar-pack",
+    "slug": "gulbahar-pack",
+    "name": "Gulbahar (Gift Set)",
+    "nameBn": "গুলবাহার (গিফট সেট)",
+    "category": "gift_set",
+    "categoryBn": "গিফট সেট",
+    "fragranceType": "Floral",
+    "shortDescription": "A curated Vellure gift set featuring Golap e Noor, Bagh-e-Noor, and Ward Al-Malaki.",
+    "shortDescriptionBn": "ভ্যালুরের যত্নে সাজানো উপহার সেট: গোলাপ-এ-নূর, বাগ-এ-নূর ও ওয়ার্ড আল-মালাকি।",
+    "description": "This Vellure combo brings together Golap e Noor, Bagh-e-Noor, and Ward Al-Malaki in one gift-ready set of sweet floral scents. Each attar is alcohol-free and made for long-lasting wear.",
+    "descriptionBn": "এই ভ্যালুর কম্বোতে একসঙ্গে রয়েছে গোলাপ-এ-নূর, বাগ-এ-নূর ও ওয়ার্ড আল-মালাকি। মিষ্টি ফুলের সুবাসের এই সেটটি উপহারের জন্য উপযোগী। প্রতিটি আতর অ্যালকোহল-মুক্ত ও দীর্ঘস্থায়ী ব্যবহারের জন্য তৈরি।",
+    "price3ml": 670,
+    "price6ml": 1230,
+    "originalPrice3ml": 870,
+    "originalPrice6ml": 1597,
+    "discount": 23,
+    "stock": 25,
+    "stock3ml": 15,
+    "stock6ml": 10,
+    "sku": "VLR-SET-GBH20",
+    "featured": false,
+    "bestSeller": true,
+    "newArrival": true,
+    "rating": 4.9,
+    "reviewsCount": 0,
+    "images": [
+      "/src/assets/images/product_vellure_golap_e_noor.jpg",
+      "/src/assets/images/product_vellure_bagh_e_noor.jpg",
+      "/src/assets/images/product_vellure_ward_al_malaki.jpg"
+    ],
+    "notes": {
+      "top": ["Rose", "Passionfruit"],
+      "topBn": ["গোলাপ", "প্যাশনফল"],
+      "heart": ["Jasmine", "Peony"],
+      "heartBn": ["জুঁই", "পিওনি"],
+      "base": ["White Musk", "Sandalwood"],
+      "baseBn": ["সাদা মাস্ক", "চন্দন"]
+    },
+    "longevity": "10-14 Hours on Skin, 24 Hours on Garments",
+    "longevityBn": "ত্বকে ১০-১৪ ঘণ্টা, পোশাকে ২৪ ঘণ্টা পর্যন্ত",
+    "sillage": "Regal & Captivating",
+    "sillageBn": "তীব্র ও চিত্তাকর্ষক",
+    "origin": "VELLURE Artisanal Atelier",
+    "originBn": "ভেল্যুর আর্টিশানাল আতর ব্লেন্ড",
+    "alcoholFree": true,
+    "packaging": "Floral triple combo packaging",
+    "packagingBn": "ফুলের ট্রিপল কম্বো প্যাকেজিং",
+    "includedItems": ["Golap e Noor", "Bagh-e-Noor", "Ward Al-Malaki"]
   }
 ];
+
 
 export const INITIAL_SETTINGS: SiteSettings = {
   whatsappNumber: "+880 1820-032330",
