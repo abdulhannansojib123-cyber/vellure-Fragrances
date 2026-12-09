@@ -1373,9 +1373,9 @@ export const INITIAL_PRODUCTS: Product[] = [
 export const INITIAL_SETTINGS: SiteSettings = {
   whatsappNumber: "+880 1820-032330",
   phone: "+880 1820-032330",
-  email: "concierge@vellurebd.com",
-  address: "Level 4, House 54, Road 11, Block D, Banani, Dhaka-1213, Bangladesh",
-  addressBn: "লেভেল ৪, হাউস ৫৪, রোড ১১, ব্লক ডি, বনানী, ঢাকা-১২১৩, বাংলাদেশ",
+  email: "contact@vellurefragrances.com",
+  address: "Moulvibazar Road, Sreemangal, Moulvibazar, Bangladesh",
+  addressBn: "মৌলভীবাজার রোড, শ্রীমঙ্গল, মৌলভীবাজার, বাংলাদেশ",
   facebook: "https://www.facebook.com/vellurefragrance/",
   instagram: "https://www.instagram.com/vellure.fragrances/",
   deliveryFeeDhaka: 70,

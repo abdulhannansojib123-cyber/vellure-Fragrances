@@ -875,7 +875,7 @@ export const Header: React.FC = () => {
 
               <div className="text-center text-xs text-[#7A7771]">
                 <p>Hotline: {settings.phone}</p>
-                <p className="mt-1">Banani, Dhaka, Bangladesh</p>
+                <p className="mt-1">Sreemangal, Moulvibazar, Bangladesh</p>
               </div>
             </div>
           </div>

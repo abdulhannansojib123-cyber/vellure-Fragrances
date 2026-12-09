@@ -249,13 +249,13 @@ function getDefaultData(): StoreData {
       }
     ],
     settings: {
-      whatsappNumber: '+8801712345678',
-      phone: '+880 1712-345678',
-      email: 'concierge@vellurebd.com',
-      address: 'Level 4, House 54, Road 11, Block D, Banani, Dhaka-1213, Bangladesh',
-      addressBn: 'লেভেল ৪, হাউস ৫৪, রোড ১১, ব্লক ডি, বনানী, ঢাকা-১২১৩, বাংলাদেশ',
-      facebook: 'https://facebook.com/vellure.fragrance.bd',
-      instagram: 'https://instagram.com/vellure.bd',
+      whatsappNumber: '+8801820032330',
+      phone: '+880 1820-032330',
+      email: 'contact@vellurefragrances.com',
+      address: 'Moulvibazar Road, Sreemangal, Moulvibazar, Bangladesh',
+      addressBn: 'মৌলভীবাজার রোড, শ্রীমঙ্গল, মৌলভীবাজার, বাংলাদেশ',
+      facebook: 'https://www.facebook.com/vellurefragrance',
+      instagram: 'https://www.instagram.com/vellure.fragrances',
       deliveryFeeDhaka: 70,
       deliveryFeeOutside: 130,
       freeDeliveryThreshold: 2000,
@@ -347,9 +347,16 @@ function readData(): StoreData {
 
   // One-time catalog replacement: persisted stores created before the new
   // 14-product catalog must not keep serving the previous product list.
-  if ((data as any).catalogVersion !== 'vellure-14-products-v8') {
+  if ((data as any).catalogVersion !== 'vellure-14-products-v9') {
     data.products = JSON.parse(JSON.stringify(INITIAL_PRODUCTS));
-    (data as any).catalogVersion = 'vellure-14-products-v8';
+    (data as any).catalogVersion = 'vellure-14-products-v9';
+    data.settings = { ...data.settings,
+      whatsappNumber: '+8801820032330', phone: '+880 1820-032330',
+      email: 'contact@vellurefragrances.com',
+      address: 'Moulvibazar Road, Sreemangal, Moulvibazar, Bangladesh',
+      addressBn: 'মৌলভীবাজার রোড, শ্রীমঙ্গল, মৌলভীবাজার, বাংলাদেশ',
+      facebook: 'https://www.facebook.com/vellurefragrance',
+      instagram: 'https://www.instagram.com/vellure.fragrances' };
     writeData(data);
   }
 
