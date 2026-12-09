@@ -114,25 +114,25 @@ export const ExclusiveComboSection: React.FC<ExclusiveComboSectionProps> = ({ pr
   const getComboBadge = (slug: string, index: number) => {
     if (slug.includes('signature-trio')) {
       return {
-        label: language === 'bn' ? '👑 সিগনেচার ট্রায়ো' : '👑 SIGNATURE TRIO',
+        label: language === 'bn' ? '👑 দরবার-এ-শাহী' : '👑 DARBAR-E-SHAHI',
         bg: 'bg-gradient-to-r from-amber-500 via-[#D4AF37] to-amber-600 text-black font-extrabold shadow-[0_0_15px_rgba(212,175,55,0.6)]'
       };
     }
     if (slug.includes('gentleman')) {
       return {
-        label: language === 'bn' ? '🎩 জেন্টলম্যানস এডিট' : "🎩 GENTLEMAN'S EDIT",
+        label: language === 'bn' ? '🎩 মেহফিল-এ-শান' : "🎩 MEHFIL-E-SHAN",
         bg: 'bg-gradient-to-r from-blue-900 to-indigo-700 border border-indigo-400/50 text-white font-bold shadow-md'
       };
     }
     if (slug.includes('elegant-aura')) {
       return {
-        label: language === 'bn' ? '✨ এলিগ্যান্ট অরা' : '✨ ELEGANT AURA',
+        label: language === 'bn' ? '✨ সুবহ-এ-নূর' : '✨ SUBH-E-NOOR',
         bg: 'bg-gradient-to-r from-rose-900 to-amber-800 border border-amber-400/50 text-[#F5D77F] font-bold shadow-sm'
       };
     }
     if (slug.includes('discovery')) {
       return {
-        label: language === 'bn' ? '💎 ৬-ইন-১ কাস্টম বক্স' : '💎 6-PIECE COFFRET',
+        label: language === 'bn' ? '💎 খাজানা-এ-ভেলুর' : '💎 KHAZANA-E-VELLURE',
         bg: 'bg-gradient-to-r from-purple-950 via-[#2A1B3D] to-[#D4AF37]/40 border border-[#D4AF37] text-[#FFF6E5] font-extrabold shadow-md'
       };
     }

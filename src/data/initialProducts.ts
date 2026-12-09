@@ -1045,9 +1045,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 5,
     "reviewsCount": 117,
     "images": [
-      "/src/assets/images/product_vellure_shahi_oud.jpg",
-      "/src/assets/images/product_vellure_misk_al_safa.jpg",
-      "/src/assets/images/product_vellure_gul_e_zafran.jpg"
+      "/src/assets/images/product_vellure_shahi_oud_1.jpg",
+      "/src/assets/images/product_vellure_misk_al_safa_1.jpg",
+      "/src/assets/images/product_vellure_gul_e_zafran_1.jpg"
     ],
     "notes": {
       "top": [
@@ -1117,9 +1117,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 124,
     "images": [
-      "/src/assets/images/product_vellure_nasim.jpg",
-      "/src/assets/images/product_vellure_aswad.jpg",
-      "/src/assets/images/product_vellure_sandal_sultan.jpg"
+      "/src/assets/images/product_vellure_nasim_1.jpg",
+      "/src/assets/images/product_vellure_aswad_1.jpg",
+      "/src/assets/images/product_vellure_sandal_sultan_1.jpg"
     ],
     "notes": {
       "top": [
@@ -1189,9 +1189,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.8,
     "reviewsCount": 131,
     "images": [
-      "/src/assets/images/product_vellure_fajar.jpg",
-      "/src/assets/images/product_vellure_jannat.jpg",
-      "/src/assets/images/product_vellure_noor_e_chandan.jpg"
+      "/src/assets/images/product_vellure_fajar_1.jpg",
+      "/src/assets/images/product_vellure_jannat_1.jpg",
+      "/src/assets/images/product_vellure_noor_e_chandan_1.jpg"
     ],
     "notes": {
       "top": [
@@ -1261,12 +1261,12 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 5,
     "reviewsCount": 138,
     "images": [
-      "/src/assets/images/product_vellure_shahi_oud.jpg",
-      "/src/assets/images/product_vellure_misk_al_safa.jpg",
-      "/src/assets/images/product_vellure_gul_e_zafran.jpg",
-      "/src/assets/images/product_vellure_sandal_sultan.jpg",
-      "/src/assets/images/product_vellure_nasim.jpg",
-      "/src/assets/images/product_vellure_anbar.jpg"
+      "/src/assets/images/product_vellure_shahi_oud_1.jpg",
+      "/src/assets/images/product_vellure_misk_al_safa_1.jpg",
+      "/src/assets/images/product_vellure_gul_e_zafran_1.jpg",
+      "/src/assets/images/product_vellure_sandal_sultan_1.jpg",
+      "/src/assets/images/product_vellure_nasim_1.jpg",
+      "/src/assets/images/product_vellure_anbar_1.jpg"
     ],
     "notes": {
       "top": [
@@ -1339,9 +1339,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "rating": 4.9,
     "reviewsCount": 0,
     "images": [
-      "/src/assets/images/product_vellure_golap_e_noor.jpg",
-      "/src/assets/images/product_vellure_bagh_e_noor.jpg",
-      "/src/assets/images/product_vellure_ward_al_malaki.jpg"
+      "/src/assets/images/product_vellure_golap_e_noor_1.jpg",
+      "/src/assets/images/product_vellure_bagh_e_noor_1.jpg",
+      "/src/assets/images/product_vellure_ward_al_malaki_1.jpg"
     ],
     "notes": {
       "top": ["Rose", "Passionfruit"],
