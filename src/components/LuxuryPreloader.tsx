@@ -17,7 +17,7 @@ export const LuxuryPreloader: React.FC = () => {
     // Begin fade-out sequence after 1200ms
     const fadeTimer = setTimeout(() => {
       setIsFading(true);
-    }, 1200);
+    }, 1600);
 
     // Unmount from DOM after transition completes (1200ms + 700ms)
     const removeTimer = setTimeout(() => {
@@ -25,7 +25,7 @@ export const LuxuryPreloader: React.FC = () => {
       try {
         sessionStorage.setItem('vellure_preloader_seen', 'true');
       } catch {}
-    }, 1900);
+    }, 2300);
 
     return () => {
       clearTimeout(fadeTimer);
@@ -48,25 +48,12 @@ export const LuxuryPreloader: React.FC = () => {
 
       {/* Central insignia container */}
       <div className="relative flex flex-col items-center text-center px-6">
-        {/* Animated Royal Insignia Monogram */}
-        <div className="relative mb-6">
-          {/* Subtle spinning golden halo ring */}
-          <div className="w-20 h-20 rounded-full border border-[#D4AF37]/30 border-t-[#FFE072] animate-spin [animation-duration:3s]" />
-
-          {/* Golden Diamond Emblem in center */}
-          <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-10 h-10 border border-[#D4AF37] rotate-45 flex items-center justify-center bg-[#151221]/80 shadow-[0_0_15px_rgba(212,175,55,0.4)]">
-              <span className="-rotate-45 font-serif text-lg font-bold text-[#FFE072] tracking-normal">
-                V
-              </span>
-            </div>
-          </div>
-        </div>
-
-        {/* Brand Name with regal serif typography */}
-        <h1 className="font-serif text-3xl sm:text-4xl text-[#F3EFEA] tracking-[0.3em] font-light uppercase">
-          VELLURE
-        </h1>
+        {/* Full brand logo */}
+        <img
+          src="/logo.jpg"
+          alt="Vellure Attar & Perfume"
+          className="w-64 sm:w-80 max-w-[80vw] h-auto rounded-2xl shadow-[0_0_40px_rgba(212,175,55,0.25)]"
+        />
 
         {/* Thin Gold Hairline divider with glowing shimmer */}
         <div className="relative w-36 h-px my-3.5 bg-gradient-to-r from-transparent via-[#D4AF37] to-transparent overflow-hidden">
