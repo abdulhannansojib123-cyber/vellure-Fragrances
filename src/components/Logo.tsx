@@ -9,8 +9,7 @@ interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({
   className = '',
-  variant = 'header',
-  showSubtitle = true
+  variant = 'header'
 }) => {
   if (variant === 'icon') {
     return (
@@ -19,7 +18,7 @@ export const Logo: React.FC<LogoProps> = ({
         <div className="relative w-14 h-14 rounded-2xl overflow-hidden border border-[#D4AF37]/70 shadow-[0_0_20px_rgba(212,175,55,0.4)] bg-black p-1">
           <img
             src={ASSET_IMAGES.logo}
-            alt="VELLURE Luxury Attar & Perfume"
+            alt="VELLURE Logo"
             className="w-full h-full object-contain filter brightness-[1.08] contrast-[1.15]"
             referrerPolicy="no-referrer"
           />
@@ -38,7 +37,7 @@ export const Logo: React.FC<LogoProps> = ({
             <div className="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-2xl overflow-hidden border-2 border-[#D4AF37] shadow-[0_0_25px_rgba(212,175,55,0.45)] bg-black p-1.5 transform group-hover:scale-105 transition-transform duration-300">
               <img
                 src={ASSET_IMAGES.logo}
-                alt="VELLURE Luxury Attar & Perfume"
+                alt="VELLURE Logo"
                 className="w-full h-full object-contain filter brightness-[1.1] contrast-[1.18]"
                 referrerPolicy="no-referrer"
               />
@@ -52,11 +51,6 @@ export const Logo: React.FC<LogoProps> = ({
                 VELLURE
               </span>
             </div>
-            <span className="text-[11px] sm:text-xs font-sans uppercase tracking-[0.34em] text-[#D4AF37] font-semibold flex items-center gap-2 mt-1">
-              <span className="w-4 h-px bg-[#D4AF37]/70"></span>
-              <span>ATTAR & PERFUME</span>
-              <span className="w-4 h-px bg-[#D4AF37]/70"></span>
-            </span>
           </div>
         </div>
       </div>
@@ -92,15 +86,6 @@ export const Logo: React.FC<LogoProps> = ({
           </span>
         </div>
 
-        {showSubtitle && (
-          <div className="flex items-center gap-1 sm:gap-1.5 mt-0.5 sm:mt-1">
-            <span className="w-2 sm:w-4 h-px bg-[#D4AF37]/70"></span>
-            <span className="text-[8px] sm:text-xs font-sans uppercase tracking-[0.16em] sm:tracking-[0.32em] text-[#D4AF37] font-semibold whitespace-nowrap">
-              ATTAR & PERFUME
-            </span>
-            <span className="w-2 sm:w-4 h-px bg-[#D4AF37]/70"></span>
-          </div>
-        )}
       </div>
     </div>
   );
